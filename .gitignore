@@ -1,0 +1,27 @@
+.gitignore:
+
+# Secrets / local env
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local vector stores
+.chroma/
+.faiss/
+
+# Local embedding model cache (download once via scripts/download_embedding_model.py)
+models/
+
+# Python
+.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db

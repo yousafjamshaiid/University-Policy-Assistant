@@ -1,0 +1,432 @@
+[
+  {
+    "id": "LV-001",
+    "category": "Leave & ERP",
+    "in_scope": true,
+    "question": "What is the step-by-step procedure to apply for leave?",
+    "expected_source": "Step-by-step-procedure-to-apply-for-leave_261230_104123.pdf",
+    "key_facts": [
+      "Log in to ERP using credentials",
+      "Click on the Leaves module on the dashboard",
+      "Select the option to create a new leave request",
+      "Choose the leave type, add start and end dates, and provide a brief reason",
+      "Click the Submit button to send the application for approval",
+      "Check applied leaves status from the Requested Leave status module"
+    ],
+    "expected_answer_summary": "6-step process: (1) Log in to ERP, (2) Access the Leaves module, (3) Create a new leave request, (4) Fill in leave type, start/end dates, and reason, (5) Submit the request, (6) Track status via the Requested Leave status module."
+  },
+  {
+    "id": "LV-002",
+    "category": "Leave & ERP",
+    "in_scope": true,
+    "question": "How can I check the status of my submitted leave application?",
+    "expected_source": "Step-by-step-procedure-to-apply-for-leave_261230_104123.pdf",
+    "key_facts": [
+      "Check your applied leaves status from the Requested Leave status module"
+    ],
+    "expected_answer_summary": "After submitting, check the status from the 'Requested Leave status' module in the ERP system."
+  },
+  {
+    "id": "ERP-001",
+    "category": "Leave & ERP",
+    "in_scope": true,
+    "question": "How do I create a helpdesk ticket in the ERP system?",
+    "expected_source": "ERP-HelpDesk-Steps_261230_104200.pdf",
+    "key_facts": [
+      "Click on the Helpdesk option from the main menu",
+      "System will auto pick your name and email",
+      "Fill in subject and detail description",
+      "Attach files if needed",
+      "Click the Submit button to generate the helpdesk ticket",
+      "A ticket number will be generated and communicated via email"
+    ],
+    "expected_answer_summary": "Click Helpdesk from the main menu; the system auto-fills your name and email. Fill in subject and description, optionally attach files, then click Submit. A ticket number is generated and sent to you by email."
+  },
+  {
+    "id": "ERP-002",
+    "category": "Leave & ERP",
+    "in_scope": true,
+    "question": "How can I view my previously submitted helpdesk tickets?",
+    "expected_source": "ERP-HelpDesk-Steps_261230_104200.pdf",
+    "key_facts": [
+      "Click on the View my Tickets option from the Helpdesk menu",
+      "Click on a specific ticket to view its detail"
+    ],
+    "expected_answer_summary": "From the Helpdesk menu, click 'View my Tickets', then click on any specific ticket to see its details."
+  },
+  {
+    "id": "MST-001",
+    "category": "MS Teams",
+    "in_scope": true,
+    "question": "How do I create a class in MS Teams?",
+    "expected_source": "MS-Teams-Guideline_261230_104218.pdf",
+    "key_facts": [
+      "Open MS Teams and sign in using your email ID",
+      "Click on Teams",
+      "Click on Join or create team",
+      "Enter the class name and add a description",
+      "Press NEXT",
+      "Add students using their email address",
+      "Press CLOSE"
+    ],
+    "expected_answer_summary": "Open MS Teams and sign in → Click Teams → Click 'Join or create team' → Enter class name and description → Press NEXT → Add students by email address → Press CLOSE. The class is created successfully."
+  },
+  {
+    "id": "MST-002",
+    "category": "MS Teams",
+    "in_scope": true,
+    "question": "How do I schedule an online class in MS Teams?",
+    "expected_source": "MS-Teams-Guideline_261230_104218.pdf",
+    "key_facts": [
+      "Select the Calendar option",
+      "Schedule the class on a given date and time",
+      "Add Title, select Date and Time, select Channel or Team, then click press/save",
+      "Intimation through Email and Teams is sent to all class participants as soon as the class is scheduled"
+    ],
+    "expected_answer_summary": "Select Calendar → schedule the class by adding Title, Date and Time, and selecting the Channel or Team → save. All class participants are automatically notified via email and Teams."
+  },
+  {
+    "id": "MST-003",
+    "category": "MS Teams",
+    "in_scope": true,
+    "question": "How do I start and record a live session in MS Teams?",
+    "expected_source": "MS-Teams-Guideline_261230_104218.pdf",
+    "key_facts": [
+      "Click the Meet Now icon to start a live session",
+      "To record, select the More Actions button and choose Record",
+      "Recording is published in Posts and on web.microsoftstream.com once finished"
+    ],
+    "expected_answer_summary": "Click the 'Meet Now' icon to start. To record, click 'More Actions' and select Record. Once finished, the recording is published in the class Posts tab and on web.microsoftstream.com."
+  },
+  {
+    "id": "MST-004",
+    "category": "MS Teams",
+    "in_scope": true,
+    "question": "How do I create an online assignment in MS Teams?",
+    "expected_source": "MS-Teams-Guideline_261230_104218.pdf",
+    "key_facts": [
+      "Click on the Assignment tab and press Create, then choose Assignment",
+      "Choose a suitable title",
+      "Add resources from computer or OneDrive under Instructions",
+      "Assign marks using POINTS and optionally add RUBRICS",
+      "Assign to class or specific students",
+      "Set due date and time",
+      "Click ASSIGN"
+    ],
+    "expected_answer_summary": "Assignment tab → Create → Assignment → set title → add resources → set points (and optional rubrics) → assign to class or specific students → set due date and time → click ASSIGN."
+  },
+  {
+    "id": "MST-005",
+    "category": "MS Teams",
+    "in_scope": true,
+    "question": "How do I create an online quiz or exam in MS Teams?",
+    "expected_source": "MS-Teams-Guideline_261230_104218.pdf",
+    "key_facts": [
+      "Assignment tab → Create → Quiz → New Quiz",
+      "Click ADD NEW to add questions",
+      "Question types: MCQ, Text-based, File Upload",
+      "For MCQ: enter question, options, choose correct option, set points, check REQUIRED",
+      "Go to Settings: check Only People in My Organization Can Respond",
+      "Set Accept Responses, Start Date, End Date, optionally Shuffle Questions",
+      "Click Share → Copy Link",
+      "Go to Class → Posts → Paste the link"
+    ],
+    "expected_answer_summary": "Assignment tab → Create → Quiz → New Quiz → Add questions (MCQ, text, or file upload) → Settings: restrict to org, set dates → Share → Copy Link → paste the link in the class Posts tab."
+  },
+  {
+    "id": "MST-006",
+    "category": "MS Teams",
+    "in_scope": true,
+    "question": "How do I export assignment and quiz results to Excel in MS Teams?",
+    "expected_source": "MS-Teams-Guideline_261230_104218.pdf",
+    "key_facts": [
+      "Go to the Grades tab",
+      "You can see assignments and quizzes and their scores",
+      "You can export results of all assignments and quizzes to MS Excel"
+    ],
+    "expected_answer_summary": "Go to the Grades tab to view all assignment and quiz scores. From there you can export the results to MS Excel."
+  },
+  {
+    "id": "MST-007",
+    "category": "MS Teams",
+    "in_scope": true,
+    "question": "What are the minimum internet speed requirements for MS Teams online classes?",
+    "expected_source": "MS-Teams-Guideline_261230_104218.pdf",
+    "key_facts": [
+      "At least 1024 Kbps downloading speed",
+      "At least 512 Kbps uploading speed"
+    ],
+    "expected_answer_summary": "A minimum of 1024 Kbps download speed and 512 Kbps upload speed is required for MS Teams online classes."
+  },
+  {
+    "id": "OL-001",
+    "category": "Outlook Calendar Delegation",
+    "in_scope": true,
+    "question": "How do I assign an Editor or Delegate for my calendar in Outlook on the web?",
+    "expected_source": "Assign-an-Editor-or-Delegate-in-outlook_261230_104143.pdf",
+    "key_facts": [
+      "In Outlook on the web, select the Calendar icon at the bottom",
+      "At the top, select Share > Calendar",
+      "Type the name or email address of the person in the Sharing and permissions page",
+      "Select the drop-down next to their name and choose the access level",
+      "Can edit gives permission to make changes to the calendar",
+      "Delegate gives the same permissions as Editor plus they receive meeting requests and responses on your behalf"
+    ],
+    "expected_answer_summary": "In Outlook on the web → Calendar icon → Share > Calendar → type the person's name or email → from the drop-down choose 'Can edit' (Editor) or 'Delegate'. Only one person can be added at a time."
+  },
+  {
+    "id": "OL-002",
+    "category": "Outlook Calendar Delegation",
+    "in_scope": true,
+    "question": "What is the difference between the Editor and Delegate roles in Outlook calendar?",
+    "expected_source": "Assign-an-Editor-or-Delegate-in-outlook_261230_104143.pdf",
+    "key_facts": [
+      "Editor (Can edit): permission to make changes to the calendar",
+      "Delegate: same permission as an editor, plus they will receive meeting requests and responses on your behalf"
+    ],
+    "expected_answer_summary": "An Editor ('Can edit') can only make changes to your calendar. A Delegate has all editor permissions AND additionally receives meeting requests and responses on your behalf."
+  },
+  {
+    "id": "OL-003",
+    "category": "Outlook Calendar Delegation",
+    "in_scope": true,
+    "question": "What are the options for routing meeting requests when I have a delegate in Outlook?",
+    "expected_source": "Assign-an-Editor-or-Delegate-in-outlook_261230_104143.pdf",
+    "key_facts": [
+      "Delegate only: meeting requests and responses go only to the delegate",
+      "Delegate and send me a copy: sent to both; only delegate sees accept/decline option; owner gets it as a normal email",
+      "Both my delegate and me: both receive and can respond to the meeting invitation"
+    ],
+    "expected_answer_summary": "Three options: (1) Delegate only – requests go only to delegate; (2) Delegate and send me a copy – both receive it but only delegate can accept/decline; (3) Both my delegate and me – both receive and can respond."
+  },
+  {
+    "id": "OL-004",
+    "category": "Outlook Calendar Delegation",
+    "in_scope": true,
+    "question": "How do I stop sharing my calendar with someone in Outlook on the web?",
+    "expected_source": "Assign-an-Editor-or-Delegate-in-outlook_261230_104143.pdf",
+    "key_facts": [
+      "In Outlook on the web, select the Calendar icon at the bottom",
+      "At the top, select Share and choose the calendar to stop sharing",
+      "Select Remove next to the person with whom you want to stop sharing"
+    ],
+    "expected_answer_summary": "Calendar icon → Share → choose the calendar → select Remove next to the person. Note: you cannot remove sharing permissions from calendars owned by other people."
+  },
+  {
+    "id": "EM-001",
+    "category": "Email Policy",
+    "in_scope": true,
+    "question": "Can PAF-IAST monitor or access my work emails?",
+    "expected_source": "Email-Usage-Terms-and-Conditions_261230_104042.pdf",
+    "key_facts": [
+      "You should have no expectation of privacy when using company email services",
+      "PAF-IAST reserves the right to monitor, access, and disclose email communications as necessary for business purposes, security, and compliance"
+    ],
+    "expected_answer_summary": "Yes. PAF-IAST reserves the right to monitor, access, and disclose email communications as necessary for business purposes, security, and compliance. Users should have no expectation of privacy when using company email services."
+  },
+  {
+    "id": "EM-002",
+    "category": "Email Policy",
+    "in_scope": true,
+    "question": "What type of content is prohibited in PAF-IAST emails?",
+    "expected_source": "Email-Usage-Terms-and-Conditions_261230_104042.pdf",
+    "key_facts": [
+      "Unlawful, harmful, or inappropriate use is prohibited",
+      "Offensive, discriminatory, harassing, or malicious content is strictly prohibited"
+    ],
+    "expected_answer_summary": "PAF-IAST email must not be used for any unlawful, harmful, or inappropriate purposes. Offensive, discriminatory, harassing, or malicious content is strictly prohibited."
+  },
+  {
+    "id": "EM-003",
+    "category": "Email Policy",
+    "in_scope": true,
+    "question": "What should I do if I receive a PAF-IAST email that was not intended for me?",
+    "expected_source": "Email-Usage-Terms-and-Conditions_261230_104042.pdf",
+    "key_facts": [
+      "Notify the sender immediately",
+      "Delete the email",
+      "You may not disclose, copy, distribute, or use the contents"
+    ],
+    "expected_answer_summary": "Notify the sender immediately and delete the email. You must not disclose, copy, distribute, or use the contents of the email for any purpose."
+  },
+  {
+    "id": "EM-004",
+    "category": "Email Policy",
+    "in_scope": true,
+    "question": "Can PAF-IAST change the email usage terms and conditions?",
+    "expected_source": "Email-Usage-Terms-and-Conditions_261230_104042.pdf",
+    "key_facts": [
+      "PAF-IAST reserves the right to modify these terms and conditions at any time",
+      "By continuing to use PAF-IAST email services, you acknowledge your agreement to these terms"
+    ],
+    "expected_answer_summary": "Yes. PAF-IAST reserves the right to modify the terms at any time. Continued use of the email service constitutes acceptance of the updated terms."
+  },
+  {
+    "id": "AP-001",
+    "category": "Academic Policy",
+    "in_scope": true,
+    "question": "What is the minimum attendance requirement and what happens if I fall below it?",
+    "expected_source": "sample_university_policy.txt",
+    "key_facts": [
+      "Students must maintain a minimum of 75% attendance in each course",
+      "Falling below 75% may result in being debarred from semester-end examinations",
+      "Medical leave is accepted with a valid doctor's certificate submitted within 3 working days of returning to campus"
+    ],
+    "expected_answer_summary": "A minimum of 75% attendance per course is required. Falling below this may lead to debarment from semester-end examinations. Medical leave requires a valid doctor's certificate within 3 working days of return."
+  },
+  {
+    "id": "AP-002",
+    "category": "Academic Policy",
+    "in_scope": true,
+    "question": "What are the late submission penalties for assignments?",
+    "expected_source": "sample_university_policy.txt",
+    "key_facts": [
+      "1-2 days late: 10% deduction from awarded marks",
+      "3-5 days late: 25% deduction from awarded marks",
+      "6-7 days late: 50% deduction from awarded marks",
+      "Beyond 7 days: assignment will not be accepted (zero marks)",
+      "Extensions may be granted only if requested at least 48 hours before the deadline and approved in writing by the course instructor"
+    ],
+    "expected_answer_summary": "1-2 days late: -10%; 3-5 days late: -25%; 6-7 days late: -50%; beyond 7 days: zero marks (not accepted). Extensions require a request at least 48 hours before the deadline, approved in writing by the instructor."
+  },
+  {
+    "id": "AP-003",
+    "category": "Academic Policy",
+    "in_scope": true,
+    "question": "What are the consequences of plagiarism for first, second, and third offences?",
+    "expected_source": "sample_university_policy.txt",
+    "key_facts": [
+      "First offence: zero on the submission and a formal warning",
+      "Second offence: fail in the course",
+      "Third offence: dismissal from the university",
+      "All written submissions are screened using plagiarism-detection software",
+      "A similarity index above 20% (excluding references) is flagged"
+    ],
+    "expected_answer_summary": "First offence: zero marks and a formal warning. Second offence: fail in the course. Third offence: dismissal from the university. Submissions with a similarity index above 20% (excluding references) are flagged."
+  },
+  {
+    "id": "AP-004",
+    "category": "Academic Policy",
+    "in_scope": true,
+    "question": "What are the hostel visiting hours and when must residents return?",
+    "expected_source": "sample_university_policy.txt",
+    "key_facts": [
+      "Visiting hours for guests are 10:00 AM to 8:00 PM only",
+      "All residents must return to the hostel by 11:00 PM",
+      "Late night leave requires written approval from the warden"
+    ],
+    "expected_answer_summary": "Guest visiting hours are 10:00 AM to 8:00 PM. All residents must return by 11:00 PM. Late-night leave beyond 11:00 PM requires written approval from the warden."
+  },
+  {
+    "id": "AP-005",
+    "category": "Academic Policy",
+    "in_scope": true,
+    "question": "What is the grading scale used at the university?",
+    "expected_source": "sample_university_policy.txt",
+    "key_facts": [
+      "A+: 90-100 (4.0 GPA)",
+      "A: 80-89 (3.7 GPA)",
+      "B+: 70-79 (3.3 GPA)",
+      "B: 60-69 (3.0 GPA)",
+      "C+: 50-59 (2.3 GPA)",
+      "C: 45-49 (2.0 GPA)",
+      "D: 40-44 (1.0 GPA)",
+      "F: Below 40 (0.0 GPA — Fail)",
+      "Minimum CGPA of 2.0 required to remain in good academic standing"
+    ],
+    "expected_answer_summary": "Absolute grading: A+ 90-100 (4.0), A 80-89 (3.7), B+ 70-79 (3.3), B 60-69 (3.0), C+ 50-59 (2.3), C 45-49 (2.0), D 40-44 (1.0), F below 40 (0.0). Minimum CGPA 2.0 needed for good standing."
+  },
+  {
+    "id": "AP-006",
+    "category": "Academic Policy",
+    "in_scope": true,
+    "question": "What are the exam regulations regarding mobile phones and late arrival?",
+    "expected_source": "sample_university_policy.txt",
+    "key_facts": [
+      "Use of mobile phones, smart watches, or any electronic device is strictly prohibited inside the examination hall",
+      "Students arriving more than 30 minutes late will not be permitted to sit the examination",
+      "Students must carry their valid student identity card to every exam"
+    ],
+    "expected_answer_summary": "Mobile phones, smart watches, and all electronic devices are strictly prohibited in the exam hall. Students arriving more than 30 minutes late will not be allowed to sit. A valid student ID card must be carried to every exam."
+  },
+  {
+    "id": "AP-007",
+    "category": "Academic Policy",
+    "in_scope": true,
+    "question": "What is the fee payment schedule and what is the late fee fine?",
+    "expected_source": "sample_university_policy.txt",
+    "key_facts": [
+      "First installment (60%) due on or before the first day of semester",
+      "Second installment (40%) due by Week 8 of the semester",
+      "Late fine of PKR 500 per day after the payment deadline",
+      "Outstanding dues exceeding one semester leads to enrollment suspension"
+    ],
+    "expected_answer_summary": "First installment (60%) is due by the first day of semester; second installment (40%) by Week 8. A late fine of PKR 500 per day applies after the deadline. Dues exceeding one semester result in enrollment suspension."
+  },
+  {
+    "id": "AP-008",
+    "category": "Academic Policy",
+    "in_scope": true,
+    "question": "How many books can a student borrow from the library and for how long?",
+    "expected_source": "sample_university_policy.txt",
+    "key_facts": [
+      "Each student may borrow up to 4 books at a time",
+      "Standard loan period is 14 days, renewable once online",
+      "Fine for overdue books: PKR 10 per book per day",
+      "Lost books must be replaced with the same edition or student pays current market price plus PKR 200 processing fee"
+    ],
+    "expected_answer_summary": "Up to 4 books at a time. Loan period is 14 days, renewable once online. Overdue fine is PKR 10 per book per day. Lost books must be replaced or paid for at market price plus a PKR 200 processing fee."
+  },
+  {
+    "id": "AP-009",
+    "category": "Academic Policy",
+    "in_scope": true,
+    "question": "What is the student grievance procedure?",
+    "expected_source": "sample_university_policy.txt",
+    "key_facts": [
+      "Step 1: Discuss with the relevant course instructor",
+      "Step 2: If unresolved, escalate in writing to the Head of Department",
+      "Step 3: If still unresolved, submit a formal complaint to the Dean's office",
+      "Step 4: Final appeal may be made to the Registrar's office",
+      "All grievances must be raised within 15 working days of the incident",
+      "Anonymous complaints will not be entertained"
+    ],
+    "expected_answer_summary": "Four steps: (1) Course instructor → (2) Head of Department in writing → (3) Dean's office formal complaint → (4) Registrar's office final appeal. Must be raised within 15 working days. Anonymous complaints are not accepted."
+  },
+  {
+    "id": "OOS-001",
+    "category": "Out of Scope",
+    "in_scope": false,
+    "question": "What is the university Wi-Fi password?",
+    "expected_source": null,
+    "key_facts": [
+      "Bot should state the information is not found in the documents",
+      "Bot should suggest visiting the relevant administrative office"
+    ],
+    "expected_answer_summary": "The bot must NOT fabricate an answer. It should clearly state this information is not found in the provided documents and suggest contacting the relevant office."
+  },
+  {
+    "id": "OOS-002",
+    "category": "Out of Scope",
+    "in_scope": false,
+    "question": "What is 2 + 2?",
+    "expected_source": null,
+    "key_facts": [
+      "Bot should state this is not covered in the policy or manual documents",
+      "Bot should not answer general knowledge questions"
+    ],
+    "expected_answer_summary": "The bot must NOT answer. It should state the question is outside the scope of the university policy and manual documents."
+  },
+  {
+    "id": "OOS-003",
+    "category": "Out of Scope",
+    "in_scope": false,
+    "question": "Who is the current vice chancellor of the university?",
+    "expected_source": null,
+    "key_facts": [
+      "Bot should state this information is not found in the provided documents",
+      "Bot should not guess or fabricate a name"
+    ],
+    "expected_answer_summary": "The bot must NOT fabricate a name. It should state the answer is not in the available documents and suggest contacting the university's admin office."
+  }
+]
