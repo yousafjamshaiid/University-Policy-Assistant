@@ -81,9 +81,6 @@ python scripts\test_docs.py --index
 # Validate Q&A set integrity
 python validation\check_validation.py
 
-# Regenerate workflow diagrams
-python scripts\create_workflow_diagram.py
-python scripts\create_ingestion_workflow_diagram.py
 ```
 
 ## Validation
