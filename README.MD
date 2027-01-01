@@ -1,4 +1,4 @@
-# University Policy Assistant Q&A ChatBot
+# University Policy Q&A ChatBot Assistant Using Reterival Augmented Generation (RAG)
 
 A Streamlit Q&A assistant that answers questions from  PAF-IAST university policy and procedure manuals using retrieval-augmented generation (RAG).
 
